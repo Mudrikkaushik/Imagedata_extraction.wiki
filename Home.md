@@ -15,9 +15,9 @@ sample invoices are all part of the midterm work.
 
 ## List Of Table
 
-Table 1: Sample Invoices Tested
-Table 2: Accuracy of Extraction per Language
-Table 3: Performance Metrics
+* Table 1: Sample Invoices Tested
+* Table 2: Accuracy of Extraction per Language
+* Table 3: Performance Metrics
 
 ## List of Figures
 

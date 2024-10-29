@@ -9,9 +9,9 @@ sample invoices are all part of the midterm work.
 
 ## List of Symbols & Abbreviations used
 
-● CSV: Comma-separated values
-● OCR: Optical Character Recognition
-● API: Application Programming Interface
+* CSV: Comma-separated values
+* OCR: Optical Character Recognition
+* API: Application Programming Interface
 
 ## List Of Table
 

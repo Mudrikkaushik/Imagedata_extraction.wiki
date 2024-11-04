@@ -1,1 +1,1 @@
-![](https://www.canva.com/design/DAFGISg_rQc/tX7srGKyK6fZwBfeVmcpww/edit?utm_content=DAFGISg_rQc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+![mudrik](https://github.com/user-attachments/assets/8fdc1ca8-b67a-408c-93d5-15a2f3508091)

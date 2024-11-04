@@ -6,26 +6,26 @@ An overview of current studies and technological advancements in the fields of i
 
 In many firms, automating the process of extracting important data from invoices is a crucial step in the invoice data extraction process. Fields like the invoice number, date, total amount, vendor information, and line items are the main focus. To do this, several strategies have been put forth, such as rule-based systems, machine-learning models, and template-based solutions.
 
-2.2.1 Methods Based on Templates
+# 2.2.1 Methods Based on Templates
 
 Template-based approaches use pre-made templates to get data out of invoices. These techniques function best when the invoices have a standard format. They have trouble, though, with bills that have different layouts and styles. Among the notable works are:
 *     Algorithms for Template Matching: These algorithms compare pre-made templates with the invoice's structure and extract data according to the template placements.
 *     Cons: Limited adaptability, expensive template upkeep, and subpar results with a variety of invoice formats.
 
-2.2.2 Models for Machine Learning
+# 2.2.2 Models for Machine Learning
 
 Because machine learning models can learn from data and adapt to varied forms, they are being utilized more and more for the extraction of invoice data.
-*    Supervised Learning Models: These models are trained on labeled invoice data to identify and extract particular fields. Neural networks, Random Forests, and Support Vector Machines (SVM) are examples of common algorithms.
-*     Deep Learning Models: Convolutional and recurrent neural networks, two types of deep learning approaches, have demonstrated promising results in processing intricate invoice patterns and reliably retrieving information.
-*     Limitations: computationally demanding, needs a lot of labeled training data, and might not work well with invoice types that haven't been seen before.
+1.     Supervised Learning Models: These models are trained on labeled invoice data to identify and extract particular fields. Neural networks, Random Forests, and Support Vector Machines (SVM) are examples of common algorithms.
+2.     Deep Learning Models: Convolutional and recurrent neural networks, two types of deep learning approaches, have demonstrated promising results in processing intricate invoice patterns and reliably retrieving information.
+3.     Limitations: computationally demanding, needs a lot of labeled training data, and might not work well with invoice types that haven't been seen before.
 
-2.2.3 Systems Based on Rules
+# 2.2.3 Systems Based on Rules
 
 Rule-based systems retrieve data from invoices according to a predetermined set of rules. OCR technology is frequently used in conjunction with these systems to recognize and extract text based on particular patterns or keywords.
     • Heuristic rules, decision trees, and regular expressions are a few examples.
     • Limitations include limited scalability, expensive maintenance requirements for rule updates, and challenges managing a variety of invoice types.
 
-2.3 Recognition of Optical Characters (OCR)
+# 2.3 Recognition of Optical Characters (OCR)
 
 OCR technology turns scanned invoice images into machine-readable text, making it essential to extracting invoice data. Numerous OCR engines exist, each with advantages and disadvantages.
 

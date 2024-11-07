@@ -1,4 +1,4 @@
-7.1 References
+# 7.1 References
 
 1.     Gelb, A. Applied Optimal Estimation. Cambridge, MA: M.I.T. Press, 1974.
 1.     Kalman, R.E., & Pucy, N.S. "New results in linear filtering and prediction theory." Trans. ASME, J. Basic Eng., Vol. 83-D, pp. 95-108, Mar. 1961.

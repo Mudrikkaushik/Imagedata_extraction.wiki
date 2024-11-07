@@ -31,10 +31,9 @@ Figure 3: Extraction Process Workflow
 2. LiteratureReview
 3. Methodology
 4. Implementation
-5. Results and Discussion
-6. Conclusions and recommendations
-7. FutureWork
-8. Bibliography/References
+5. Testing and Validation
+6. Summary and Future Work
+7. Bibliography/References
 
 
 

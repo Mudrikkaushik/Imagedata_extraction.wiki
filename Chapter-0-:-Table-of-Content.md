@@ -27,13 +27,13 @@ Figure 3: Extraction Process Workflow
 
 ## Table of Contents
 
-1. Introduction
-2. LiteratureReview
-3. Methodology
-4. Implementation
-5. Testing and Validation
-6. Summary and Future Work
-7. Bibliography/References
+1. [Introduction](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-1:-Introduction)
+2. [LiteratureReview](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-2:-Literature-Review)
+3. [Methodology](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-3:-Methodology)
+4. [Implementation](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-4:-Implementation)
+5. [Testing and Validation](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-5:-Testing-and-Validation)
+6. [Summary and Future Work](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-6:-Summary-and-Future-Task)
+7. [Bibliography/References](https://github.com/Mudrikkaushik/Imagedata_extraction/wiki/Chapter-7:-Bibliography-References)
 
 
 

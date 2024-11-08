@@ -115,3 +115,29 @@ Improvement:
 1.    Improvements to NLP models to better recognize entities in different languages.
 1.    Improve UI based on feedback.
 
+#Testcases
+
+## Image processing TestCases:
+
+1. preprocessed images with contour
+
+![image](https://github.com/user-attachments/assets/c41eba3e-0b7c-47c1-b25f-029effc05bbf)
+
+1. Conversion of the image from RGB to Greyscale
+
+![image](https://github.com/user-attachments/assets/8ea0e616-d2bc-47c8-af33-0aa742700b91)
+
+1. Analysis of image using regex function
+
+![image](https://github.com/user-attachments/assets/fafbaca7-a477-43c8-b13f-7acd0b8e7180)
+
+1. File upload Functionality in the Streamlit interface
+
+![image](https://github.com/user-attachments/assets/8c5bb1a7-4bd8-408a-9fa9-35446e3aa307)
+
+1. Analysis output display on the interface
+
+![image](https://github.com/user-attachments/assets/b636ed30-43e9-4972-bf6b-b3639d3392c2)
+
+![image](https://github.com/user-attachments/assets/cbfdc383-0406-4c54-9bd5-9c871fc50431)
+
